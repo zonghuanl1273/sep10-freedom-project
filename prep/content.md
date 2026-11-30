@@ -87,8 +87,9 @@ Topic: **Drawing**
   * It can print materials within seconds of the machine in helping people with getting materials that they are required to have or in need for their builds or certain creative use.
 * Hologram Maps
   * It can show a 3D of a map hologram in the place you're located and you can change its size and drag it with you to find destinations or places.
- * Robotic Scanning People
+ * Robotic Scantrons
    * It is able to scan your condition and cure it but also in your mood and have the exact feelings to comfort you.
  * Multi Flying Controller
    * It is able to have many buttons to use in playing games but also stretched very long and can float with a table handle to rest your hand on.
- * 
+ * Hologram pen
+   * A pen that is able to be drawn in real life but hologram so you can walk through it and adjust certain parts of the pen drawing lines.
