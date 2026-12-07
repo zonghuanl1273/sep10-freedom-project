@@ -9,7 +9,7 @@ Topic: **Drawing**
 
 ##### Software
 * ibispaint
-* Least Help Information
+* Least Helpful Information
   * The app consists in many uses for artists to benefit from their drawing and in digital technology
   * This helps them have more features and lets them have a way to do more use in digital rather than traditional.
   * A handful of people use this app as it helps many artists through reference
