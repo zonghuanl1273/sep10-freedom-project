@@ -2,14 +2,14 @@
 Topic: **Drawing**
 
 ## Overview/Introduction/Context
-* Drawing is a well decent known type of thing people do in free time or in use of understanding creativity for their own future or understanding what their potential of what they can do with it.
-* Drawing can have many pros and fewer cons in it overall use with many things, like technologies, digital, or even real life life materials.
+* Drawing is a well decent known type of thing people do in their free time or in use of understanding creativity for their own future or understanding what their potential of what they can do with it.
+* Drawing can have many pros and fewer cons in it overall use with many things, like technologies, digital, or even real life materials and it benefit.
 
 ## Part A: existing technology
 
 ##### Software
 * ibispaint
-* Least Helpful Information
+* Least Helpful Information About it use
   * The app consists in many uses for artists to benefit from their drawing and in digital technology
   * This helps them have more features and lets them have a way to do more use in digital rather than traditional.
   * A handful of people use this app as it helps many artists through reference
@@ -17,7 +17,7 @@ Topic: **Drawing**
   * Very good than most of the apps shown on software of drawing digitally
   * Less advertisement videos
   * Publicly show your art.
-* Helpful Information
+* Helpful Information About it use
   * Doesn't cost money
   * Supports any technology
   * Less GB/MB used
