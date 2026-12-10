@@ -80,7 +80,7 @@ Topic: **Drawing**
 * Things that are categorizing:
   
   - Expensive - Cheapest
-  - Memories it can store
+  - Memories - Data
 
 ## Part B: possible future technology
 * Fast developing Printing Material Machines
