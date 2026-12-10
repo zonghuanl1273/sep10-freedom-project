@@ -89,7 +89,7 @@ Topic: **Drawing**
   * It can show a 3D of a map hologram in the place you're located and you can change its size and drag it with you to find destinations or places.
  * Robotic Scantrons
    * It is able to scan your condition and cure it but also in your mood and have the exact feelings to comfort you.
- * Multi Flying Controller
-   * It is able to have many buttons to use in playing games but also stretched very long and can float with a table handle to rest your hand on.
- * Hologram pen
+ * Multi brain scanner
+   * It is able to scan through your brain and show your previous imagination of what you think of to be used for inspiration towards design and art.\
+ * Holographic Pen
    * A pen that is able to be drawn in real life but hologram so you can walk through it and adjust certain parts of the pen drawing lines.
