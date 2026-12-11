@@ -2,8 +2,7 @@
 Topic: **Drawing**
 
 ## Overview/Introduction/Context
-* Drawing is a well decent known type of thing people do in their free time or in use of understanding creativity for their own future or understanding what their potential of what they can do with it.
-* Drawing can have many pros and fewer cons in it overall use with many things, like technologies, digital, or even real life materials and it benefit.
+Drawing is a well decent known type of thing people do in their free time or in use of understanding creativity for their own future or understanding what their potential of what they can do with it. Drawing can have many pros and fewer cons in it overall use with many things, like technologies, digital, or even real life materials and it benefit in playing roles of architecture buildings and more through technology.
 
 ## Part A: existing technology
 
