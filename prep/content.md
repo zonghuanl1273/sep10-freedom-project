@@ -6,8 +6,8 @@ Drawing is a well decent known type of thing people do in their free time or in 
 
 ## Part A: existing technology
 
-##### Software
-* ibispaint
+## Software
+### Ibispaint
 * Information About it use
   * The app consists in many uses for artists to benefit from their drawing and in digital technology
   * This helps them have more features and lets them have a way to do more use in digital rather than traditional.
@@ -32,8 +32,8 @@ Drawing is a well decent known type of thing people do in their free time or in 
   - Free to Not Free
   - Ads to No Ads
 
-##### Hardware
-* Phone
+## Hardware
+### Phone
 * Benefital About it use
   * The phone consists in many different benefits within the existing technologies as you can bring it to different places
   * It can help a lot of people within real life and also in drawing or any in use of creativity.
@@ -54,7 +54,7 @@ Drawing is a well decent known type of thing people do in their free time or in 
 
  <img width="600" height="438" alt="Phone3" src="https://github.com/user-attachments/assets/b77f8676-93e3-42ca-8aef-4fc4bbe8be21" />
 
- * Computer
+ ### Computer
  * Information About itself
    * Holds many Memories/data.
    * Loads fast.
